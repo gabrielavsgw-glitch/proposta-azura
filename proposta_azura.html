@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Proposta Comercial 2026 · Azura Comunicação Estratégica</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cacau: #2E1A0E;
+    --sangue: #7B2D2D;
+    --terracota: #C4756B;
+    --caramelo: #9B6E55;
+    --rosa-po: #E8C9BE;
+    --linho: #F5EDE0;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background-color: var(--cacau);
+    color: var(--linho);
+    font-family: 'Lato', sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  /* HEADER / CAPA */
+  .capa {
+    background: var(--cacau);
+    border-left: 6px solid var(--sangue);
+    padding: 60px 40px 50px;
+    position: relative;
+    overflow: hidden;
+  }
+  .capa::before {
+    content: '';
+    position: absolute;
+    top: 0; right: 0;
+    width: 200px; height: 200px;
+    background: var(--sangue);
+    opacity: 0.08;
+    border-radius: 50%;
+    transform: translate(60px, -60px);
+  }
+  .capa-label {
+    font-family: 'Lato', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    color: var(--caramelo);
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  .capa-divider {
+    height: 1px;
+    background: var(--caramelo);
+    opacity: 0.4;
+    margin-bottom: 40px;
+  }
+  .capa-headline {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 6vw, 52px);
+    font-weight: 700;
+    line-height: 1.15;
+    margin-bottom: 32px;
+  }
+  .capa-headline span.destaque { color: var(--sangue); }
+  .capa-headline span.sub { color: var(--caramelo); }
+
+  .capa-texto {
+    color: var(--rosa-po);
+    font-size: 14px;
+    max-width: 540px;
+    margin-bottom: 40px;
+    line-height: 1.8;
+  }
+
+  .diferenciais-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    max-width: 640px;
+    margin-bottom: 48px;
+  }
+  @media (max-width: 520px) { .diferenciais-grid { grid-template-columns: 1fr; } }
+
+  .diferencial-item {
+    border-left: 3px solid var(--sangue);
+    padding-left: 14px;
+  }
+  .diferencial-item strong {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--linho);
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+  .diferencial-item p {
+    font-size: 12.5px;
+    color: var(--rosa-po);
+    line-height: 1.6;
+  }
+
+  .assinatura {
+    border-top: 1px solid rgba(232,201,190,0.2);
+    padding-top: 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+  .assinatura-nome {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    color: var(--linho);
+  }
+  .assinatura-sub {
+    font-size: 11px;
+    color: var(--caramelo);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-top: 4px;
+  }
+  .logo-azura {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    color: var(--sangue);
+    text-align: right;
+  }
+  .logo-azura small {
+    display: block;
+    font-family: 'Lato', sans-serif;
+    font-size: 9px;
+    color: var(--caramelo);
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+  }
+
+  /* SEÇÕES GERAIS */
+  .secao {
+    padding: 56px 40px;
+    border-left: 6px solid var(--sangue);
+    border-top: 1px solid rgba(232,201,190,0.1);
+  }
+  .secao-label {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    color: var(--caramelo);
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+  .secao-divider {
+    height: 1px;
+    background: rgba(232,201,190,0.25);
+    margin-bottom: 32px;
+  }
+  .secao h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(24px, 4vw, 34px);
+    font-weight: 700;
+    color: var(--linho);
+    margin-bottom: 20px;
+    line-height: 1.2;
+  }
+  .secao p {
+    color: var(--rosa-po);
+    font-size: 14px;
+    max-width: 620px;
+    margin-bottom: 14px;
+  }
+
+  /* QUOTE */
+  .quote-box {
+    background: var(--sangue);
+    padding: 24px 28px;
+    margin: 24px 0 32px;
+    max-width: 620px;
+  }
+  .quote-box p {
+    font-family: 'Playfair Display', serif;
+    font-size: 15px;
+    font-style: italic;
+    color: var(--linho);
+    margin: 0;
+    max-width: none;
+  }
+
+  /* PLANOS */
+  .plano {
+    padding: 56px 40px;
+    border-left: 6px solid var(--sangue);
+    border-top: 1px solid rgba(232,201,190,0.1);
+    position: relative;
+  }
+  .plano-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 28px;
+    flex-wrap: wrap;
+  }
+  .plano-numero {
+    background: var(--sangue);
+    padding: 10px 16px;
+    flex-shrink: 0;
+  }
+  .plano-numero .num-label {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    color: var(--rosa-po);
+    text-transform: uppercase;
+    display: block;
+  }
+  .plano-numero .num {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--linho);
+    display: block;
+    line-height: 1;
+  }
+  .plano-info { flex: 1; min-width: 200px; }
+  .plano-tag {
+    display: inline-block;
+    background: var(--caramelo);
+    color: var(--cacau);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    margin-bottom: 8px;
+  }
+  .plano-nome {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(20px, 3.5vw, 28px);
+    font-weight: 700;
+    color: var(--linho);
+    margin-bottom: 4px;
+    line-height: 1.2;
+  }
+  .plano-preco {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    color: var(--caramelo);
+    font-weight: 600;
+  }
+  .plano-desc {
+    color: var(--rosa-po);
+    font-size: 13.5px;
+    margin-bottom: 8px;
+    max-width: 580px;
+  }
+  .plano-intro {
+    font-family: 'Playfair Display', serif;
+    font-size: 15px;
+    color: var(--linho);
+    margin-bottom: 24px;
+    font-style: italic;
+    max-width: 580px;
+  }
+  .entregas-label {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    color: var(--caramelo);
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  .entregas-divider {
+    height: 1px;
+    background: rgba(232,201,190,0.2);
+    margin-bottom: 20px;
+  }
+  .entregas-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px 32px;
+    max-width: 680px;
+    margin-bottom: 28px;
+  }
+  @media (max-width: 560px) { .entregas-grid { grid-template-columns: 1fr; } }
+
+  .entrega-item {
+    border-left: 3px solid var(--sangue);
+    padding-left: 12px;
+  }
+  .entrega-item strong {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--linho);
+    margin-bottom: 3px;
+  }
+  .entrega-item p {
+    font-size: 12px;
+    color: var(--rosa-po);
+    line-height: 1.55;
+    margin: 0;
+    max-width: none;
+  }
+  .plano-rodape {
+    background: var(--sangue);
+    padding: 18px 22px;
+    max-width: 680px;
+    margin-top: 8px;
+  }
+  .plano-rodape p {
+    font-family: 'Playfair Display', serif;
+    font-size: 13px;
+    font-style: italic;
+    color: var(--linho);
+    margin: 0;
+    max-width: none;
+    text-align: center;
+  }
+
+  /* TRANSPARÊNCIA */
+  .trans-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px 36px;
+    max-width: 680px;
+    margin-top: 24px;
+  }
+  @media (max-width: 560px) { .trans-grid { grid-template-columns: 1fr; } }
+
+  .trans-item {
+    border-top: 2px solid var(--caramelo);
+    padding-top: 14px;
+  }
+  .trans-item strong {
+    display: block;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--linho);
+    margin-bottom: 6px;
+  }
+  .trans-item p {
+    font-size: 12.5px;
+    color: var(--rosa-po);
+    margin: 0;
+    max-width: none;
+    line-height: 1.6;
+  }
+
+  /* CTA FINAL */
+  .cta-section {
+    background: var(--sangue);
+    padding: 56px 40px;
+    text-align: center;
+  }
+  .cta-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(22px, 4vw, 32px);
+    font-weight: 700;
+    color: var(--linho);
+    margin-bottom: 14px;
+    line-height: 1.3;
+  }
+  .cta-section p {
+    color: var(--rosa-po);
+    font-size: 14px;
+    max-width: 500px;
+    margin: 0 auto 36px;
+    line-height: 1.75;
+  }
+
+  .btn-whatsapp {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background: #25D366;
+    color: #fff;
+    font-family: 'Lato', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    padding: 18px 36px;
+    text-decoration: none;
+    letter-spacing: 0.04em;
+    transition: background 0.2s, transform 0.2s;
+    margin-bottom: 16px;
+  }
+  .btn-whatsapp:hover {
+    background: #1ebe5d;
+    transform: translateY(-2px);
+  }
+  .btn-whatsapp svg { width: 22px; height: 22px; flex-shrink: 0; }
+
+  .btn-sub {
+    display: block;
+    font-size: 11px;
+    color: var(--rosa-po);
+    letter-spacing: 0.08em;
+    margin-top: 10px;
+    opacity: 0.8;
+  }
+
+  /* FOOTER */
+  footer {
+    background: var(--cacau);
+    border-left: 6px solid var(--sangue);
+    padding: 28px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  footer span {
+    font-size: 11px;
+    color: var(--caramelo);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  /* NAV ÂNCORA */
+  .nav-ancora {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--cacau);
+    border-bottom: 1px solid rgba(155,110,85,0.3);
+    padding: 12px 40px;
+    display: flex;
+    gap: 24px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .nav-ancora::-webkit-scrollbar { display: none; }
+  .nav-ancora a {
+    color: var(--rosa-po);
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    transition: color 0.2s;
+  }
+  .nav-ancora a:hover { color: var(--caramelo); }
+</style>
+</head>
+<body>
+
+<nav class="nav-ancora">
+  <a href="#contexto">Contexto</a>
+  <a href="#plano1">Plano 01</a>
+  <a href="#plano2">Plano 02</a>
+  <a href="#plano3">Plano 03</a>
+  <a href="#transparencia">Transparência</a>
+  <a href="#cta">Contato</a>
+</nav>
+
+<!-- CAPA -->
+<section class="capa">
+  <p class="capa-label">Proposta Comercial · 2026</p>
+  <div class="capa-divider"></div>
+
+  <h1 class="capa-headline">
+    Gestão Estratégica de<br>
+    <span class="destaque">Posicionamento</span><br>
+    <span class="sub">&amp; Conversão</span>
+  </h1>
+
+  <p class="capa-texto">
+    A gestão de redes sociais para unidades de saúde evoluiu. Hoje, a conversa não é mais sobre postar vídeos — é sobre posicionamento local, organização de leads, construção de autoridade e análise contínua de resultados.
+  </p>
+
+  <div class="diferenciais-grid">
+    <div class="diferencial-item">
+      <strong>Especialidade no nicho</strong>
+      <p>Conheço o ecossistema da rede por dentro — sem período de adaptação.</p>
+    </div>
+    <div class="diferencial-item">
+      <strong>Direção, não postagem</strong>
+      <p>Defino o que falar, como falar e quando — com foco em autoridade local.</p>
+    </div>
+    <div class="diferencial-item">
+      <strong>Processo e transparência</strong>
+      <p>Relatórios regulares, leads organizados e cobrança ativa da equipe.</p>
+    </div>
+    <div class="diferencial-item">
+      <strong>Respeito às diretrizes</strong>
+      <p>Toda produção segue o manual da franqueadora, com personalização local.</p>
+    </div>
+  </div>
+
+  <div class="assinatura">
+    <div>
+      <div class="assinatura-nome">Gabii Alexandrino</div>
+      <div class="assinatura-sub">Azura · Comunicação Estratégica</div>
+    </div>
+    <div class="logo-azura">
+      AZURA
+      <small>Comunicação Estratégica</small>
+    </div>
+  </div>
+</section>
+
+<!-- CONTEXTO -->
+<section class="secao" id="contexto">
+  <p class="secao-label">Contexto</p>
+  <div class="secao-divider"></div>
+  <h2>Por que este plano existe?</h2>
+
+  <div class="quote-box">
+    <p>"Fazer com que a sua unidade seja vista como a referência da cidade — e crescer de forma consistente."</p>
+  </div>
+
+  <p>Em 2026, o orgânico não é canal de aquisição primária para a maioria dos negócios locais. O alcance orgânico médio no Instagram ficou entre 1,5% e 3% da base de seguidores. No Facebook, abaixo de 1%.</p>
+  <p>Mas um perfil bem gerido constrói a confiança que faz o anúncio converter — e reduz o custo por lead em campanhas pagas. O paciente vê o anúncio, clica, visita o perfil, consome 3 ou 4 conteúdos e só então decide entrar em contato. O orgânico é esse meio do caminho.</p>
+  <p>Sem ele, o tráfego pago fica mais caro. Com ele, o anúncio encontra uma vitrine preparada para receber.</p>
+</section>
+
+<!-- PLANO 01 -->
+<section class="plano" id="plano1">
+  <div class="plano-header">
+    <div class="plano-numero">
+      <span class="num-label">Plano</span>
+      <span class="num">01</span>
+    </div>
+    <div class="plano-info">
+      <span class="plano-tag">Entrada Ideal</span>
+      <div class="plano-nome">Presença e Constância</div>
+      <div class="plano-preco">R$ 600 / mês</div>
+    </div>
+  </div>
+
+  <p class="plano-desc">Ideal para unidades que precisam manter vitrine ativa e organizar o fluxo de contatos.</p>
+  <p class="plano-intro">A base de toda estratégia digital é a constância.</p>
+
+  <p class="entregas-label">Entregas Incluídas</p>
+  <div class="entregas-divider"></div>
+
+  <div class="entregas-grid">
+    <div class="entrega-item">
+      <strong>Materiais oficiais da franquia</strong>
+      <p>Gestão técnica no Facebook e Instagram, seguindo as diretrizes da rede.</p>
+    </div>
+    <div class="entrega-item">
+      <strong>8 vídeos mensais (2/semana)</strong>
+      <p>Edição e publicação com roteiro padrão para Reels, mantendo constância no feed.</p>
+    </div>
+    <div class="entrega-item">
+      <strong>Stories diários planejados</strong>
+      <p>Roteiro entregue à unidade com foco em autoridade local e fortalecimento de comunidade.</p>
+    </div>
+    <div class="entrega-item">
+      <strong>SAC e coleta de leads</strong>
+      <p>Respostas 2× ao dia. Leads registrados em planilha e secretaria avisada na hora do contato.</p>
+    </div>
+    <div class="entrega-item">
+      <strong>Cobrança semanal de materiais</strong>
+      <p>Acompanhamento ativo junto aos fisioterapeutas para garantir o fluxo de produção.</p>
+    </div>
+  </div>
+
+  <div class="plano-rodape">
+    <p>O algoritmo do Instagram funciona como um termômetro de confiança. Perfis ativos têm maior entrega orgânica e custam menos para alcançar pessoas.</p>
+  </div>
+</section>
+
+<!-- PLANO 02 -->
+<section class="plano" id="plano2">
+  <div class="plano-header">
+    <div class="plano-numero">
+      <span class="num-label">Plano</span>
+      <span class="num">02</span>
+    </div>
+    <div class="plano-info">
+      <span class="plano-tag">Mais Contratado</span>
+      <div class="plano-nome">Crescimento Estruturado</div>
+      <div class="plano-preco">R$ 850 / mês</div>
+    </div>
+  </div>
+
+  <p class="plano-desc">Para unidades que querem organização, constância e melhora real na geração de contatos.</p>
+  <p class="plano-intro">Direção estratégica mensal — cada mês tem foco, temas e linha de comunicação definidos.</p>
+
+  <p class="entregas-label">Entregas Incluídas</p>
+  <div class="entregas-divider"></div>
+
+  <div class="entregas-grid">
+    <div class="entrega-item">
+      <strong>Direcionamento mensal estratégico</strong>
+      <p>Todo mês definimos os temas prioritários. Nada é feito de forma aleatória.</p>
+    </div>
+    <div class="entrega-item">
+      <strong>6 vídeos estratégicos por mês</strong>
+      <p>Roteiros com abertura forte, estrutura de fala e condução de autoridade.</p>
+    </div>
+    <div class="entrega-item">
+      <strong>4 provas sociais por mês</strong>
+      <p>Depoimento em vídeo + foto — fundamentais para quebrar a objeção antes do agendamento.</p>
+    </div>
+    <div class="entrega-item">
+      <strong>Stories com base no mercado local</strong>
+      <p>Análise de cultura local e contexto atual para adaptar os roteiros ao momento.</p>
+    </div>
+    <div class="entrega-item">
+      <strong>Postagem e edição completa</strong>
+      <p>Padrão visual e técnico garantidos em todas as publicações.</p>
+    </div>
+    <div class="entrega-item">
+      <strong>SAC e coleta de leads</strong>
+      <p>Extração de contatos para planilha. Secretaria avisada a cada novo lead registrado.</p>
+    </div>
+  </div>
+
+  <div class="plano-rodape">
+    <p>O paciente decide com os olhos. Ele precisa ver o rosto do profissional e as histórias de quem já foi tratado — várias vezes — antes de decidir agendar.</p>
+  </div>
+</section>
+
+<!-- PLANO 03 -->
+<section class="plano" id="plano3">
+  <div class="plano-header">
+    <div class="plano-numero">
+      <span class="num-label">Plano</span>
+      <span class="num">03</span>
+    </div>
+    <div class="plano-info">
+      <span class="plano-tag">Máxima Performance</span>
+      <div class="plano-nome">Performance e Posicionamento</div>
+      <div class="plano-preco">R$ 1.200 / mês</div>
+    </div>
+  </div>
+
+  <p class="plano-desc">Para unidades que querem se consolidar como referência máxima com suporte total de conversão.</p>
+  <p class="plano-intro">Começa com diagnóstico profundo e entrega estrutura total de posicionamento e análise.</p>
+
+  <p class="entregas-label">Entregas Incluídas</p>
+  <div class="entregas-divider"></div>
+
+  <div class="entregas-grid">
+    <div class="entrega-item">
+      <strong>Briefing de Imersão 360°</strong>
+      <p>Diagnóstico com entrevistas com secretarias e fisioterapeutas para mapear o público real.</p>
+    </div>
+    <div class="entrega-item">
+      <strong>Análise SWOT e de mercado</strong>
+      <p>Mapeamento de forças, fraquezas, oportunidades e análise da concorrência local.</p>
+    </div>
+    <div class="entrega-item">
+      <strong>Ciclo de Posicionamento (90 dias)</strong>
+      <p>Reunião trimestral estratégica com o gestor para revisão de metas e ajuste de rota.</p>
+    </div>
+    <div class="entrega-item">
+      <strong>Conteúdo On-Demand</strong>
+      <p>Criação de artes e vídeos conforme a necessidade da estratégia, sem limites rígidos.</p>
+    </div>
+    <div class="entrega-item">
+      <strong>Engenharia de Métricas</strong>
+      <p>Análise quinzenal: replicamos o que gera lead e testamos novos formatos para o que não performou.</p>
+    </div>
+    <div class="entrega-item">
+      <strong>SAC 4× ao dia + Relatório semanal</strong>
+      <p>Máxima agilidade entre o interesse do paciente e o agendamento da equipe.</p>
+    </div>
+  </div>
+
+  <div class="plano-rodape">
+    <p>A diferença entre uma clínica comum e uma referência regional não está no equipamento — está na forma como o paciente enxerga o seu trabalho.</p>
+  </div>
+</section>
+
+<!-- TRANSPARÊNCIA -->
+<section class="secao" id="transparencia">
+  <p class="secao-label">Transparência</p>
+  <div class="secao-divider"></div>
+  <h2>Informações importantes sobre a parceria</h2>
+
+  <div class="trans-grid">
+    <div class="trans-item">
+      <strong>Por que não garantimos faturamento?</strong>
+      <p>Nosso papel é atrair o paciente e entregar o contato qualificado à sua equipe. O agendamento depende da agilidade da recepção e da experiência clínica. Prometer números fixos seria desonesto.</p>
+    </div>
+    <div class="trans-item">
+      <strong>Fase estratégica inicial (10 dias)</strong>
+      <p>Antes de qualquer publicação, fazemos um diagnóstico completo: cultura da unidade, perfil da equipe, objeções dos pacientes e análise de concorrência.</p>
+    </div>
+    <div class="trans-item">
+      <strong>Modelo de contratação</strong>
+      <p>Trabalhamos em formato mensal e pré-pago. O primeiro pagamento é no ato da contratação. Os meses seguintes vencem todo dia 05 ou dia 10.</p>
+    </div>
+    <div class="trans-item">
+      <strong>Benefício de pontualidade</strong>
+      <p>Pagamentos realizados até o dia 05 têm desconto de R$ 50,00 sobre o valor do plano contratado.</p>
+    </div>
+    <div class="trans-item">
+      <strong>Nota fiscal</strong>
+      <p>Emitimos nota fiscal de todos os serviços prestados.</p>
+    </div>
+    <div class="trans-item">
+      <strong>Alinhamento com a franquia</strong>
+      <p>Toda a produção segue as diretrizes da rede. Alinhamos qualquer adaptação local com o gestor antes de publicar.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta-section" id="cta">
+  <h2>Podemos formalizar a parceria e já agendar o diagnóstico inicial?</h2>
+  <p>Sem uma estratégia clara, o digital acaba sendo um esforço isolado sem retorno. Com estrutura, você passa a ter previsibilidade, visibilidade e um fluxo de contatos organizado.</p>
+
+  <a class="btn-whatsapp" href="https://wa.me/5544999999999?text=Ol%C3%A1%20Gabii%2C%20vi%20sua%20proposta%20e%20quero%20entender%20mais%20sobre%20os%20planos%20da%20Azura." target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+    Falar com Gabii no WhatsApp
+  </a>
+  <span class="btn-sub">Resposta geralmente em menos de 24h · Sem compromisso</span>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <span>Gabii Alexandrino · Azura Comunicação Estratégica</span>
+  <span>Cascavel, PR · 2026</span>
+</footer>
+
+</body>
+</html>
